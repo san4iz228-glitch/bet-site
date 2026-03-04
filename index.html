@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Demo Sports Betting</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Demo Sports Betting</h1>
+        <div class="balance">
+            Баланс: <span id="balance">1000</span> ₴
+            <button onclick="resetBalance()">Reset</button>
+        </div>
+
+        <div class="events">
+            <div class="event">
+                <h3>Team A vs Team B (1.8)</h3>
+                <input type="number" id="bet1" placeholder="Сума ставки">
+                <button onclick="placeBet(1.8, 'Team A vs Team B', 'bet1')">Ставка</button>
+            </div>
+
+            <div class="event">
+                <h3>Team C vs Team D (2.3)</h3>
+                <input type="number" id="bet2" placeholder="Сума ставки">
+                <button onclick="placeBet(2.3, 'Team C vs Team D', 'bet2')">Ставка</button>
+            </div>
+
+            <div class="event">
+                <h3>Team E vs Team F (1.5)</h3>
+                <input type="number" id="bet3" placeholder="Сума ставки">
+                <button onclick="placeBet(1.5, 'Team E vs Team F', 'bet3')">Ставка</button>
+            </div>
+        </div>
+
+        <h2>Історія ставок</h2>
+        <ul id="history"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
